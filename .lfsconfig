@@ -1,0 +1,4 @@
+[lfs]
+batch = true
+concurrent = true
+transfers = "basic"
